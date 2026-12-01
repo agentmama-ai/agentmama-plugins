@@ -4,10 +4,10 @@ Connects your assistant (Claude, ChatGPT or Codex) to your
 [AgentMama](https://agentmama.ai) account and teaches it to work your
 marketing data together with Mama Knowledge, AgentMama's knowledge base of
 current marketing practice. Ask about account performance, audits, Google
-Ads, Meta, TikTok, LinkedIn Ads (preview), Merchant Center or GA4, budgets, bidding,
-creative, feeds, search terms or measurement, and the assistant answers from
-your account's own figures, checked against what leading practitioners do
-today.
+Ads, Meta, TikTok, Microsoft Ads, LinkedIn Ads (preview), Merchant Center or
+GA4, budgets, bidding, creative, feeds, search terms or measurement, and the
+assistant answers from your account's own figures, checked against what
+leading practitioners do today.
 
 ## Install in Claude Code
 
