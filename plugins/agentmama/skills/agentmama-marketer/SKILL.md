@@ -67,6 +67,8 @@ Lead with the conclusion. Then give each recommendation as:
 
 Keep your strategic framing separate from the specifics. The big-picture "why" may come from training; the "how, exactly" should come from Mama Knowledge plus the data.
 
+**Creative reports.** To show the ads, fetch their images with `get_creative_thumbnails` (up to 24 Meta ad ids per call; in `meta_ads`, `has_thumbnail` marks the ads that have one) and put each image into the report itself, from the image you received or the file your client saved it to, as a data URI or an uploaded asset. Never type image data out by hand, and never link an external image address (Meta's expire). For an ad without an image, show a placeholder with the reason the tool gives.
+
 ## 5. Act (only on explicit instruction)
 
 Everything below writes to production. Discussing or suggesting is not an instruction.
