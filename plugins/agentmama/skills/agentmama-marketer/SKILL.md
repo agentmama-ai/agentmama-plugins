@@ -67,7 +67,7 @@ Lead with the conclusion. Then give each recommendation as:
 
 Keep your strategic framing separate from the specifics. The big-picture "why" may come from training; the "how, exactly" should come from Mama Knowledge plus the data.
 
-**Creative reports.** To show the ads, fetch their images with `get_creative_thumbnails` (up to 24 Meta ad ids per call; in `meta_ads`, `has_thumbnail` marks the ads that have one) and put each image into the report itself, from the image you received or the file your client saved it to, as a data URI or an uploaded asset. Never type image data out by hand, and never link an external image address (Meta's expire). For an ad without an image, show a placeholder with the reason the tool gives.
+**Creative reports.** To show the ads, fetch their images with `get_creative_thumbnails` (up to 24 Meta ad ids per call; in `meta_ads`, `has_thumbnail` marks the ads that have one) and put each image into the report itself, from the image you received or the file your client saved it to, as a data URI or an uploaded asset. Never type image data out by hand, and never link an external image address (Meta's and Klaviyo's expire). For an ad without an image, show a placeholder with the reason the tool gives. Email reports work the same way: `get_creative_thumbnails` with channel `KLAVIYO` takes up to 24 messages per call as message and variation (from `messaging_messages` or `messaging_performance`) and answers the top of each email; group `messaging_performance` by `message_name` and `subject` to put names and subject lines beside the numbers. A message whose state is `RECONNECT` has no picture until the account reconnects Klaviyo in the app: say so.
 
 ## 5. Act (only on explicit instruction)
 
